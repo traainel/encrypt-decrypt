@@ -1,0 +1,10 @@
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\bin\Debug\net8.0\ConsoleApp3.exe
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.csproj.AssemblyReference.cache
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.AssemblyInfoInputs.cache
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.AssemblyInfo.cs
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.csproj.CoreCompileInputs.cache
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleA.88426B56.Up2Date
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.dll
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\refint\ConsoleApp3.dll
+C:\Users\sergo\source\repos\ConsoleApp3\ConsoleApp3\obj\Debug\net8.0\ConsoleApp3.pdb
